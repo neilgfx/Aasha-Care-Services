@@ -14,7 +14,7 @@ const Services = () => {
       features: [
         'Continuous Monitoring: 24/7 observation of vital signs.',
         'Post-Surgical Care: Expert wound dressing and catheter management.',
-        'Chronic Disease Management: Specialized care for Diabetes & Hypertension.',
+        'Specialized care Chronic Disease Management.',
         'Geriatric Care: Respectful assistance for elderly family members.',
         'Medication Management: Timely and accurate administration.'
       ],

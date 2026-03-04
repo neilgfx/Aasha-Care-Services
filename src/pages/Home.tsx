@@ -10,7 +10,7 @@ const Home = () => {
       <section className="relative h-[90vh] flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img
-            src="https://images.unsplash.com/photo-1576765608535-5f04d1e3f289?auto=format&fit=crop&q=80&w=2000"
+            src="https://picsum.photos/seed/aasha-india-care/1920/1080"
             alt="Compassionate Care"
             className="w-full h-full object-cover"
             referrerPolicy="no-referrer"
@@ -63,7 +63,7 @@ const Home = () => {
               className="relative"
             >
               <img
-                src="https://images.unsplash.com/photo-1584515933487-779824d29309?auto=format&fit=crop&q=80&w=1000"
+                src="https://picsum.photos/seed/aasha-welcome/1000/800"
                 alt="Caregiver with elderly"
                 className="rounded-3xl shadow-2xl relative z-10"
                 referrerPolicy="no-referrer"

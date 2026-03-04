@@ -108,8 +108,8 @@ const Contact = () => {
               </div>
 
               <div className="p-8 bg-slate-50 rounded-3xl border border-slate-100">
-                <h4 className="font-bold text-slate-900 mb-2">Owner</h4>
-                <p className="text-slate-600">Uday Dongaonkar</p>
+                <h4 className="font-bold text-slate-900 mb-2">Owners</h4>
+                <p className="text-slate-600">Uday Dongaonkar & Sagar K.</p>
               </div>
             </div>
 
