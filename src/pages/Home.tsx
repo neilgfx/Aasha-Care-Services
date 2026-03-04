@@ -10,7 +10,7 @@ const Home = () => {
       <section className="relative h-[90vh] flex items-center overflow-hidden">
         <div className="absolute inset-0 z-0">
           <img
-            src="https://picsum.photos/seed/aasha-india-care/1920/1080"
+            src="https://media.licdn.com/dms/image/v2/D5612AQELBfzWNXSJiQ/article-cover_image-shrink_720_1280/B56Zf06ZnwHYAY-/0/1752160652540?e=2147483647&v=beta&t=djuqXRW8XB9DelXbEHBGtuZYNhBNkOHpQOT7ET6HQLg"
             alt="Compassionate Care"
             className="w-full h-full object-cover"
             referrerPolicy="no-referrer"
@@ -63,7 +63,7 @@ const Home = () => {
               className="relative"
             >
               <img
-                src="https://picsum.photos/seed/aasha-welcome/1000/800"
+                src="https://content.jdmagicbox.com/v2/comp/gurgaon/e2/011pxx11.xx11.180219160725.w2e2/catalogue/singh-nursing-bureau-gurgaon-sector-39-gurgaon-nurse-bureaus-0sz0gtynyj.jpg"
                 alt="Caregiver with elderly"
                 className="rounded-3xl shadow-2xl relative z-10"
                 referrerPolicy="no-referrer"
