@@ -174,8 +174,19 @@ export const Footer = () => {
           </div>
         </div>
         
-        <div className="border-t border-slate-800 pt-8 text-center text-xs">
+        <div className="border-t border-slate-800 pt-8 text-center text-xs space-y-2">
           <p>© {new Date().getFullYear()} Aasha Care Services. All rights reserved.</p>
+          <p className="text-slate-400">
+            Website design & developed by{' '}
+            <a
+              href="https://www.amsdesign.in"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-slate-300 hover:text-brand-primary transition-colors underline underline-offset-2"
+            >
+              Abridge Media Services (www.amsdesign.in)
+            </a>
+          </p>
         </div>
       </div>
     </footer>
